@@ -1,0 +1,77 @@
+* {
+  font-family: "Times New Roman", Times, serif;
+  color: white;
+}
+
+h1,
+h3 {
+  color: cadetblue;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+#profile {
+  align-items: center;
+  text-align: center;
+}
+
+body {
+  background-color: black;
+}
+
+#job-item {
+  font-weight: bold;
+}
+
+#links {
+  text-align: center;
+}
+
+#item2 {
+  padding-top: 10px;
+}
+
+#menu {
+  position: sticky;
+  top: 0;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#it1,
+#it2,
+#it3,
+#it4,
+#it5,
+#it6,
+#it7 {
+  display: inline;
+  padding-right: 10px;
+  padding-left: 10px;
+  color: black;
+  background-color: cadetblue;
+}
+
+a {
+  text-decoration: none;
+  user-select: none;
+  color: white;
+  text-align: center;
+}
+
+#link1,
+#link2 {
+  color: red;
+  text-decoration: underline;
+}
+
+a:hover {
+  font-weight: bold;
+}
